@@ -18,8 +18,8 @@ jobs:
         id: check_deadline
         run: |
           # ✅ الموعد النهائي بالأوقيت العالمي UTC
-          # 2:00 PM بتوقيت مصر = 12:00 PM بتوقيت UTC
-          DEADLINE="2025-10-31T12:00:00Z"
+          # 12:45 PM بتوقيت مصر = 10:45 AM بتوقيت UTC
+          DEADLINE="2025-10-31T10:45:00Z"
           NOW=$(date -u +'%Y-%m-%dT%H:%M:%SZ')
 
           echo "🕓 Current UTC time: $NOW"
